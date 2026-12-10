@@ -99,6 +99,7 @@ Nocode enables programmers and non-programmers to create application software th
 - [ILLA Cloud](https://github.com/illacloud/illa-builder) - Accelerate your internal tools development.
 - [JetAdmin](https://www.jetadmin.io/) - Build apps for your teams without engineering effort.
 - [Joget](https://www.joget.org/) - Open Source platform to easily build, run and maintain apps.
+- [Krut AI](https://krut.ai/) - AI app builder that turns a plain-English description into a full-stack web app with Google sign-in and a database, published on your own domain (free plan included).
 - [Microsoft Power Apps](https://powerapps.microsoft.com/) - Lowcode app platform.
 - [Ninox](https://ninox.com/) - Make your business process digital in the cloud.
 - [Odoo](https://www.odoo.com/) - Open Source business management app builder.
