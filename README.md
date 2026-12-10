@@ -68,6 +68,7 @@ Nocode enables programmers and non-programmers to create application software th
 - [Tray.io](https://tray.io/) - Integrate your entire stack with the leading general automation platform.
 - [Workato](https://www.workato.com/) - Workflow automation, AI, Bots and more.
 - [Zapier](https://zapier.com/) - Connect your apps and automate tasks.
+- [Fluxmétier](https://fluxmetier.com/) - Packs of n8n workflows by profession (real estate agencies, accounting firms) to import into your own n8n instance, with a French setup guide and demo workbook.
 
 ## Forms
 
