@@ -46,6 +46,7 @@ Nocode enables programmers and non-programmers to create application software th
 
 - [Boltic](https://www.boltic.io/) - AI Workflow Automation, MCP Servers and AI Agents.
 - [Camunda](https://camunda.com/) - Workflow and decision automation.
+- [Cotton](https://www.heycotton.app/for/no-code-builders) - Show Cotton a job once on any website and it does every row.
 - [Decisions](https://decisions.com/) - Automate Everything.
 - [FlowForma](https://www.flowforma.com/) - Empower business people to digitize processes in-house, with a digital process automation tool trusted by IT.
 - [Flowise](https://flowiseai.com/) - Build AI agents visually, an open source agentic systems development platform.
