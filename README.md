@@ -55,6 +55,7 @@ Nocode enables programmers and non-programmers to create application software th
 - [Kintone](https://www.kintone.com/) - All-in-one workplace platform to build, share, and automate custom workflows and processes for data-driven results.
 - [Make](https://www.make.com/) - Connect apps and automate workflows in a few clicks with AI.
 - [Microsoft Power Automate](https://www.microsoft.com/de-de/power-platform/products/power-automate) - Streamline repetitive tasks and paperless processes.
+- [Momentum AI (AI Managed Agents)](https://agents.needmomentum.com/ai-managed-agents/) - Managed AI agents for phones, inbox, meeting follow-through, weekly reporting, and site watch with human sign-off.
 - [n8n](https://n8n.io/) - Open Source and extendable workflow automation.
 - [Node-RED](https://nodered.org/) - Open Source lowcode programming for event-driven applications.
 - [Parabola](https://parabola.io/) - Workflow automation built for ops & finance teams.
