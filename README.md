@@ -63,6 +63,7 @@ Nocode enables programmers and non-programmers to create application software th
 - [Pipefy](https://www.pipefy.com/) - Design and automate business workflows in minutes.
 - [ProcessMaker](https://www.processmaker.com/) - Lowcode BPM and Digital Process Automation Platform.
 - [Process.st](https://www.process.st/) - Simple, free and powerful way to manage your team's recurring checklists and procedures.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 - [Tonkean](https://tonkean.com/) - A Enterprise Standard for Process Orchestration.
 - [Taskade](https://www.taskade.com/) - AI-native workspace platform to build apps, deploy AI agents, and automate workflows from one prompt.
 - [Tray.io](https://tray.io/) - Integrate your entire stack with the leading general automation platform.
