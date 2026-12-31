@@ -66,6 +66,7 @@ Nocode enables programmers and non-programmers to create application software th
 - [Tonkean](https://tonkean.com/) - A Enterprise Standard for Process Orchestration.
 - [Taskade](https://www.taskade.com/) - AI-native workspace platform to build apps, deploy AI agents, and automate workflows from one prompt.
 - [Tray.io](https://tray.io/) - Integrate your entire stack with the leading general automation platform.
+- [WareRushAI](https://warerushai.com/solutions/b2b-wholesale-marketplace) - Automate multi-channel inventory sync, order-to-fulfillment workflows, shipping labels, parcel tracking, and B2B invoicing with AI.
 - [Workato](https://www.workato.com/) - Workflow automation, AI, Bots and more.
 - [Zapier](https://zapier.com/) - Connect your apps and automate tasks.
 
